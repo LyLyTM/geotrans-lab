@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geotrans-lab"
+version = "0.1.0"
+description = "Exact oracle for edge geodesic transversals of cylinder and toroidal grids (arXiv:2612.28229)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["geotrans_lab"]
